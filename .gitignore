@@ -1,0 +1,20 @@
+# Subprojects (have their own repos)
+yieldo/
+filimon-app/
+
+# Secrets
+.env
+**/.env
+**/credentials.json
+**/token.json
+
+# Temp files
+*.tmp
+file_1---*.txt
+node_modules/
+
+# SQLite databases (contain user data)
+*.db
+
+# OS
+.DS_Store

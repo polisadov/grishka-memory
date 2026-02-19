@@ -1,0 +1,41 @@
+{
+  "alerts": [
+    {
+      "name": "🚨 РКН",
+      "match": { "any": ["роскомнадзор", "zapret-info@rkn.gov.ru", "rkn.gov.ru", "запрещенная информация"] }
+    },
+    {
+      "name": "💼 Affilyads Finance",
+      "match": { "from": ["finance@affilyads.com"] }
+    },
+    {
+      "name": "🏦 Банки",
+      "match": { "from": ["@tinkoff", "@sberbank", "@alfabank", "@vtb", "@raiffeisen"] }
+    },
+    {
+      "name": "💳 Платежи", 
+      "match": { "from": ["@paypal", "@stripe", "@yoomoney", "@qiwi"] }
+    },
+    {
+      "name": "🔐 Безопасность",
+      "match": { "subject": ["подтверд", "confirm", "verify", "код", "code", "пароль", "password", "вход", "login"] }
+    },
+    {
+      "name": "📦 Доставка",
+      "match": { "from": ["@cdek", "@boxberry", "@pochta.ru", "@ozon.ru", "@wildberries", "@delivery"] }
+    },
+    {
+      "name": "🛠 Сервисы",
+      "match": { "from": ["@github.com", "@gitlab", "@telegram.org", "@google.com"] }
+    },
+    {
+      "name": "⚠️ Срочное",
+      "match": { "subject": ["срочно", "urgent", "важно", "important", "немедленно"] }
+    }
+  ],
+  "ignore": [
+    { "from": ["newsletter@", "promo@", "marketing@", "news@", "digest@"] },
+    { "subject": ["подписка", "рассылка", "скидк", "акци", "распродаж", "черная пятница", "промокод"] },
+    { "from": ["noreply@linkedin", "notifications@linkedin"] }
+  ]
+}
